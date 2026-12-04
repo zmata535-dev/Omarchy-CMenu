@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "cmenu",
+  "name": "CMenu",
+  "version": "1.0.0",
+  "author": "zmata535-dev",
+  "description": "A top-left column-width preset menu.",
+  "kinds": ["service"],
+  "entryPoints": { "service": "Service.qml" }
+}
