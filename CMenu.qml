@@ -27,7 +27,7 @@ Item {
         exclusionMode: ExclusionMode.Ignore
         WlrLayershell.layer: WlrLayer.Overlay
         WlrLayershell.aboveWindows: true
-        WlrLayershell.namespace: "cmenu"
+        WlrLayershell.namespace: "io.github.zmata535-dev.cmenu"
         WlrLayershell.keyboardFocus: WlrKeyboardFocus.None
         anchors { top: true; left: true }
         margins { top: root.service.cornerSize + Style.space(10); left: Style.space(10) }

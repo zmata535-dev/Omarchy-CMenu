@@ -108,7 +108,7 @@ Item {
   }
 
   IpcHandler {
-    target: "cmenu"
+    target: "io.github.zmata535-dev.cmenu"
     function open(): void { root.open() }
     function close(): void { root.close() }
     function toggle(): void { root.toggle() }
